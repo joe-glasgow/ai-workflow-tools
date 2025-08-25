@@ -1,0 +1,66 @@
+{
+  "name": "ai-development-workflow",
+  "version": "1.0.0",
+  "description": "AI-powered development workflow CLI tools - streamline your development process with intelligent automation",
+  "main": "src/index.js",
+  "bin": {
+    "pc": "./bin/pc",
+    "aiw": "./bin/aiw",
+    "wt": "./bin/wt"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint . --ext .ts,.js",
+    "prepublishOnly": "npm test && npm run build",
+    "postinstall": "node scripts/post-install.js"
+  },
+  "keywords": [
+    "ai",
+    "development",
+    "workflow",
+    "cli",
+    "automation",
+    "persona",
+    "project-management",
+    "productivity"
+  ],
+  "author": "Joe Morrison <joe@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joe-glasgow/ai-development-workflow.git"
+  },
+  "bugs": {
+    "url": "https://github.com/joe-glasgow/ai-development-workflow/issues"
+  },
+  "homepage": "https://joe-glasgow.github.io/ai-development-workflow/",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.0.0",
+    "inquirer": "^9.2.0",
+    "axios": "^1.5.0",
+    "dotenv": "^16.3.0",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/inquirer": "^9.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.45.0",
+    "jest": "^29.6.0",
+    "@types/jest": "^29.5.0",
+    "typescript": "^5.1.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "templates/",
+    "docs/",
+    "README.md",
+    "LICENSE"
+  ]
+}
